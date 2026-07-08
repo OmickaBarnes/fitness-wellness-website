@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact the FitWell Guide team with questions or feedback about the website.">
+  <title>FitWell Guide — Contact Us</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header and navigation (consistent on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">FW</span>
+        FitWell Guide
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-menu">Menu ☰</button>
+      <nav class="main-nav" id="site-menu" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="fitness.html">Fitness Plans</a></li>
+          <li><a href="wellness.html">Wellness Tips</a></li>
+          <li><a href="nutrition.html">Nutrition Guide</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Page banner ===== -->
+    <section class="page-banner" aria-labelledby="page-heading">
+      <div class="container">
+        <h1 id="page-heading">Contact Us</h1>
+        <p>
+          Have a question, a suggestion, or feedback about the website? Send
+          us a message using the form below.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===== Contact form ===== -->
+    <section class="section" aria-labelledby="form-heading">
+      <div class="container contact-layout">
+
+        <div>
+          <h2 id="form-heading">Send a Message</h2>
+          <p>All fields are required.</p>
+
+          <!--
+            This form does not send real messages. Submission is handled by
+            js/script.js, which validates the fields and shows a success
+            message. HTML5 "required" attributes provide built-in validation.
+          -->
+          <form id="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required
+                     autocomplete="name" placeholder="Your full name">
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required
+                     autocomplete="email" placeholder="name@example.com">
+              <p class="form-hint">We will only use this to reply to your message.</p>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" required
+                     placeholder="What is your message about?">
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required
+                        placeholder="Type your message here..."></textarea>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+
+            <!-- Success message shown by js/script.js after a valid submission -->
+            <p id="form-success" class="form-success" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+
+        <aside class="card" aria-label="About this form">
+          <div class="icon-circle" aria-hidden="true">✉️</div>
+          <h3>Before You Write</h3>
+          <p>
+            FitWell Guide is a static academic project, so this form prepares
+            your message for review rather than sending it over the internet.
+          </p>
+          <p>
+            If you spot a broken link, a typo, or something that could be
+            clearer, we would love to hear about it.
+          </p>
+          <div class="disclaimer-box">
+            This website provides general information only and is not medical
+            advice.
+          </div>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer (consistent on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section aria-label="About FitWell Guide">
+          <h3>FitWell Guide</h3>
+          <p>
+            A beginner-friendly guide to simple fitness, wellness, and
+            nutrition habits. Created as a static website project for a
+            school computing assignment.
+          </p>
+        </section>
+        <nav aria-label="Footer navigation">
+          <h3>Pages</h3>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="fitness.html">Fitness Plans</a></li>
+            <li><a href="wellness.html">Wellness Tips</a></li>
+            <li><a href="nutrition.html">Nutrition Guide</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <section aria-label="Disclaimer">
+          <h3>Please Note</h3>
+          <p>
+            This website provides general information only and is not
+            medical advice.
+          </p>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 FitWell Guide · F3T2 12 Computing: Authoring a Website · Static academic project</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
